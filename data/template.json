@@ -1,0 +1,51 @@
+{
+  "institution_name": "Metro Institute of Technology",
+  "id_regex": "^[A-Z]{2,4}\\d{6,8}$",
+  "aspect_ratio": 1.5852,
+  "reference_image_path": "data/template_ref.png",
+  "baseline_saturation": 78.0,
+  "regions": {
+    "logo": {
+      "x": 0.04,
+      "y": 0.04,
+      "w": 0.14,
+      "h": 0.2
+    },
+    "photo": {
+      "x": 0.05,
+      "y": 0.28,
+      "w": 0.25,
+      "h": 0.56
+    },
+    "name": {
+      "x": 0.33,
+      "y": 0.28,
+      "w": 0.4,
+      "h": 0.12
+    },
+    "id_number": {
+      "x": 0.33,
+      "y": 0.43,
+      "w": 0.38,
+      "h": 0.11
+    },
+    "dates": {
+      "x": 0.33,
+      "y": 0.57,
+      "w": 0.38,
+      "h": 0.2
+    },
+    "qr_barcode": {
+      "x": 0.75,
+      "y": 0.34,
+      "w": 0.2,
+      "h": 0.34
+    },
+    "hologram": {
+      "x": 0.77,
+      "y": 0.72,
+      "w": 0.17,
+      "h": 0.2
+    }
+  }
+}

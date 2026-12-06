@@ -1,0 +1,10 @@
+streamlit>=1.38.0
+opencv-python>=4.10.0
+pillow>=10.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+pytesseract>=0.3.13
+rapidocr-onnxruntime>=1.4.0
+pyzbar>=0.1.9
+qrcode>=7.4.2
+fpdf2>=2.8.0
